@@ -1,5 +1,5 @@
 name: feech_font_kai
-version: 1.2.0
+version: 1.4.0
 description: "Flutter Experience Emma Can Help - Font - Kai"
 homepage: "https://github.com/shanyuliang/feech_font_kai"
 repository: "https://github.com/shanyuliang/feech_font_kai"
@@ -24,11 +24,3 @@ flutter:
     - family: KaiTi
       fonts:
         - asset: assets/fonts/AdobeKaiTi.otf
-    - family: NotoSans
-      fonts:
-        - asset: assets/fonts/NotoSans-VariableFont.ttf
-        - asset: assets/fonts/NotoSans-Italic-VariableFont.ttf
-          style: italic
-    - family: NotoSansMono
-      fonts:
-        - asset: assets/fonts/NotoSansMono-VariableFont.ttf
