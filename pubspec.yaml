@@ -1,0 +1,26 @@
+name: feech_font_kai
+version: 1.0.0
+description: "Flutter Experience Emma Can Help - Font - Kai"
+homepage: "https://github.com/shanyuliang/feech_font_kai"
+repository: "https://github.com/shanyuliang/feech_font_kai"
+issue_tracker: "https://github.com/shanyuliang/feech_font_kai/issues"
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+environment:
+  sdk: ">=3.13.7 <4.0.0"
+  flutter: ">=3.47.8"
+dependencies:
+  flutter:
+    sdk: flutter
+flutter:
+  generate: true
+  uses-material-design: true
+  fonts:
+    - family: KaiTi
+      fonts:
+        - asset: assets/fonts/AdobeKaiTi.otf
